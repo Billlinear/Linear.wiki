@@ -1,9 +1,5 @@
-Welcome to the Linear wiki!
-
-
 <head>
-<head>
-Linear Electric, Inc. - Safety With Quality</title>
+Linear Electric, Inc. - Safety With Quality
 <style type="text/css">
 <!--
 body {
