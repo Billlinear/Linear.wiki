@@ -1,4 +1,37 @@
 Welcome to the Linear wiki!
+<head>
+
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+
+<title>Linear Electric, Inc. - Safety With Quality</title>
+
+<style type="text/css">
+
+<!--
+
+body {
+
+	margin-left: 0px;
+
+	margin-top: 0px;
+
+	margin-right: 0px;
+
+	margin-bottom: 0px;
+
+	background-image: url(images/bkgd.jpg);
+
+}
+
+.style1 {
+
+	color: #999999;
+
+	font-size: 12px;
+
+	font-family: Arial, Helvetica, sans-serif;
+
+
 <body>
 <table border="0" cellpadding="0" cellspacing="0" width="100%">
 <tbody>
