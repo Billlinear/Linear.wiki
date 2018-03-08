@@ -17,9 +17,9 @@ Welcome to the Linear wiki!
 <tr>
 <td class="active" align="center" valign="middle" width="118">HOME</td>
 <td class="active" align="center" valign="middle" width="131"><a href="about.html">ABOUT US</a></td>
-<td align="center" valign="middle" width="125"><a href="services.html">SERVICES</a></td>
-<td align="center" valign="middle" width="103"><a href="jobs.html">CLIENTS</a></td>
+<td align="center" valign="middle" width="125"><a href="services.html">Projects</a></td>
+<td align="center" valign="middle" width="103"><a href="jobs.html">Material</a></td>
 <td align="center" valign="middle" width="112"><a href="safety.html">SAFETY</a></td>
-<td align="center" valign="middle" width="159"><a href="contact.html">CONTACT US</a></td>
+
 </tr>
 </tbody>
