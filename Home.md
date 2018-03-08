@@ -1,14 +1,8 @@
 Welcome to the Linear wiki!
 <head>
-
-<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
-
 <title>Linear Electric, Inc. - Safety With Quality</title>
-
 <style type="text/css">
-
 <!--
-
 body {
 
 	margin-left: 0px;
