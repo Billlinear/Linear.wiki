@@ -1,4 +1,7 @@
 Welcome to the Linear wiki!
+<html xmlns="http://www.w3.org/1999/xhtml">
+
+<head>
 <head>
 <title>Linear Electric, Inc. - Safety With Quality</title>
 <style type="text/css">
