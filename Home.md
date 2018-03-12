@@ -1,3 +1,3 @@
 <head>
-# Linear Electric, Inc. - Safety With Quality
-</header>
+# Linear Electric Inc. ## Safety with Quality
+</head>
