@@ -1,7 +1,3 @@
-<STYLE type="text/css">
-A:link {COLOR:FF0000}
-BODY {background-COLOR:0000FF}
-</style>
 
 <head>
 <h1> Linear Electric Inc.</h1>
